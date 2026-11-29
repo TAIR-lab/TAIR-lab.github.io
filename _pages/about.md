@@ -17,6 +17,10 @@ news: true
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
+images:
+  slider: true
+team_slider: true # photo slideshow below the news (_includes/team_slider.liquid)
+
 announcements:
   enabled: true # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items

@@ -1,0 +1,13 @@
+<style>
+  .team-slider { clear: both; margin-top: 2rem; --swiper-navigation-color: var(--global-theme-color); --swiper-pagination-color: var(--global-theme-color); }
+  .team-slider swiper-slide img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: contain; }
+  .team-slider figure { margin: 0; }
+</style>
+
+<div class="team-slider">
+<swiper-container keyboard="true" navigation="true" pagination="true" pagination-clickable="true" rewind="true" autoplay-delay="6000" autoplay-pause-on-mouse-enter="true">
+  <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/MICCAI_2025_awards.jpg" class="img-fluid" alt="TAIR Lab first places at the MICCAI 2025 challenges" %}</swiper-slide>
+  <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/RCS_FDS_talk_2024.jpg" class="img-fluid" alt="Yunpeng Li speaking at the Faculty of Dental Surgery, Royal College of Surgeons of England" %}</swiper-slide>
+  <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/Team_Photo.jpg" class="img-fluid" alt="TAIR team" %}</swiper-slide>
+</swiper-container>
+</div>

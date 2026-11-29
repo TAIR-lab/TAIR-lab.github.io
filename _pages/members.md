@@ -10,10 +10,6 @@ horizontal: false
 ---
 
 <!-- pages/members.md -->
-
-<div class="mb-4">
-{% include figure.liquid loading="eager" path="assets/img/Team_Photo.jpg" class="img-fluid rounded z-depth-1" alt="TAIR team" %}
-</div>
 <div class="members">
 {% if site.enable_project_categories and page.display_categories %}
   <!-- Display categorized members -->

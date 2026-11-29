@@ -48,6 +48,11 @@ layout: default
       {% include news.liquid limit=true %}
     {% endif %}
 
+    <!-- Photo slideshow -->
+    {% if page.team_slider %}
+      {% include team_slider.liquid %}
+    {% endif %}
+
     <!-- Latest posts -->
     {% if page.latest_posts and page.latest_posts.enabled %}
       <h2>
