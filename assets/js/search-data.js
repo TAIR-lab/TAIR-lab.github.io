@@ -406,6 +406,11 @@ ninja.data = [{
           description: "PhD student in statistical machine learning (2023-).",
           section: "Members",handler: () => {
               window.location.href = "/members/johnjobrady/";
+            },},{id: "members-owen-addison",
+          title: 'Owen Addison',
+          description: "Professor of Oral Rehabilitation",
+          section: "Members",handler: () => {
+              window.location.href = "/members/owenaddison/";
             },},{id: "members-ruiyang-hao",
           title: 'Ruiyang Hao',
           description: "PhD student in Dental and Health Science Research (2025-).",
@@ -580,11 +585,11 @@ ninja.data = [{
           section: "News",},{id: "news-yunpeng-li-spoke-on-a-panel-on-the-dental-workforce-and-innovation-in-care-delivery-at-the-westminster-health-forum-policy-conference-next-steps-for-dentistry-in-england-access-prevention-and-reform-on-the-safe-adoption-of-ai-in-dental-practice",
           title: 'Yunpeng Li spoke on a panel on the dental workforce and innovation in...',
           description: "",
-          section: "News",},{id: "news-yunpeng-li-gave-an-invited-talk-trustworthy-ai-for-the-modern-dental-practice-opportunities-and-limits-for-real-world-use-in-the-artificial-intelligence-session-of-the-annual-scientific-meeting-of-the-association-of-british-academic-oral-and-maxillofacial-surgeons-abaoms-at-the-institute-of-physics-london",
-          title: 'Yunpeng Li gave an invited talk, “Trustworthy AI for the modern dental practice:...',
+          section: "News",},{id: "news-yunpeng-li-gave-an-invited-talk-in-the-artificial-intelligence-session-of-the-annual-scientific-conference-of-the-association-of-british-academic-oral-and-maxillofacial-surgeons-abaoms-at-the-institute-of-physics-london",
+          title: 'Yunpeng Li gave an invited talk in the Artificial Intelligence session of the...',
           description: "",
-          section: "News",},{id: "news-yunpeng-li-gave-an-invited-talk-on-trustworthy-ai-for-the-modern-dental-practice-to-the-community-of-practice-at-the-institute-of-dentistry-queen-mary-university-of-london",
-          title: 'Yunpeng Li gave an invited talk on trustworthy AI for the modern dental...',
+          section: "News",},{id: "news-yunpeng-li-gave-an-invited-talk-to-the-community-of-practice-at-the-institute-of-dentistry-queen-mary-university-of-london",
+          title: 'Yunpeng Li gave an invited talk to the Community of Practice at the...',
           description: "",
           section: "News",},{id: "projects-bayesian-detector-combination",
           title: 'Bayesian Detector Combination',
