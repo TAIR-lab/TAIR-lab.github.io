@@ -591,7 +591,7 @@ ninja.data = [{
           section: "News",},{id: "news-yunpeng-li-gave-an-invited-online-talk-to-the-community-of-practice-at-the-institute-of-dentistry-queen-mary-university-of-london",
           title: 'Yunpeng Li gave an invited online talk to the Community of Practice at...',
           description: "",
-          section: "News",},{id: "news-owen-addison-gave-a-cpd-webinar-with-dentistry-co-uk-ai-in-dentistry-appraising-and-using-diagnostic-support-tools-safely-on-demand-recording-is-available",
+          section: "News",},{id: "news-owen-addison-gave-a-cpd-webinar-with-dentistry-co-uk-ai-in-dentistry-appraising-and-using-diagnostic-support-tools-safely",
           title: 'Owen Addison gave a CPD webinar with Dentistry.co.uk, “AI in dentistry: appraising and...',
           description: "",
           section: "News",},{id: "projects-bayesian-detector-combination",
