@@ -19,7 +19,7 @@ horizontal: false
 
 ## Past funded projects
 
-- **[NIHR Invention for Innovation (i4i) Product Development Award](https://fundingawards.nihr.ac.uk/award/NIHR204566)**, _[Development and pre-market evaluation of AI-assisted dental disease detection with radiography](https://www.kcl.ac.uk/news/dentists-could-soon-have-a-new-ai-co-pilot-to-detect-tooth-decay)_, £1.75M, 2023 to 2026. PI: [Yunpeng Li](https://yunpengli.ac/).
+- **[NIHR Invention for Innovation (i4i) Product Development Award](https://fundingawards.nihr.ac.uk/award/NIHR204566)**, _[Development and pre-market evaluation of AI-assisted dental disease detection with radiography](https://www.kcl.ac.uk/news/dentists-could-soon-have-a-new-ai-co-pilot-to-detect-tooth-decay)_, £1.75M, 2023 to 2026. PI: [Yunpeng Li](https://yunpengli.ac/). Co-PI: [Owen Addison](https://www.kcl.ac.uk/people/owen-addison).
 
 <!-- pages/projects.md -->
 <div class="projects">
