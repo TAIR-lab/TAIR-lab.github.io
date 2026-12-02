@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Welcome [Yongxin Yang](https://scholar.google.com/citations?user=F7PtrL8AAAAJ&hl=en) to the Faculty of Dentistry, Oral & Craniofacial Sciences at King's College London! Yongxin joins us as a Doubleday AI Academic Fellow in Translational Health Research.
+Welcome [Yongxin Yang](https://www.kcl.ac.uk/people/yongxin-yang) to the Faculty of Dentistry, Oral & Craniofacial Sciences at King's College London! Yongxin joins us as a Doubleday AI Academic Fellow in Translational Health Research.
