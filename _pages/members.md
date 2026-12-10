@@ -5,7 +5,7 @@ permalink: /members/
 description: 
 nav: true
 nav_order: 2
-display_categories: [Faculty, PhD Students, Associate, Past Members]
+display_categories: [Faculty, Research Associates, PhD Students, Past Members]
 horizontal: false
 ---
 
