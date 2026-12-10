@@ -416,6 +416,11 @@ ninja.data = [{
           description: "PhD student in Dental and Health Science Research (2025-).",
           section: "Members",handler: () => {
               window.location.href = "/members/ruiyanghao/";
+            },},{id: "members-tangzheng-lian",
+          title: 'Tangzheng Lian',
+          description: "Research Associate (2026-).",
+          section: "Members",handler: () => {
+              window.location.href = "/members/tangzhenglian/";
             },},{id: "members-weidong-liang",
           title: 'Weidong Liang',
           description: "Research Associate (2026-).",
@@ -593,6 +598,12 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-owen-addison-gave-a-cpd-webinar-with-dentistry-co-uk-ai-in-dentistry-appraising-and-using-diagnostic-support-tools-safely",
           title: 'Owen Addison gave a CPD webinar with Dentistry.co.uk, “AI in dentistry: appraising and...',
+          description: "",
+          section: "News",},{id: "news-welcome-tangzheng-lian-to-the-group-tangzheng-joins-us-as-a-research-associate-on-the-horizon-europe-project-biofactory",
+          title: 'Welcome Tangzheng Lian to the group! Tangzheng joins us as a Research Associate...',
+          description: "",
+          section: "News",},{id: "news-yunpeng-li-presented-our-project-funded-by-the-mps-foundation-trustworthy-ai-supported-dental-record-self-auditing-and-risk-mitigation-at-its-webinar-a-panel-discussion-followed-with-george-wright-dental-director-of-dental-protection-and-dr-raj-rattan-mbe-chaired-by-adrian-jackson-head-of-the-mps-foundation",
+          title: 'Yunpeng Li presented our project funded by The MPS Foundation, Trustworthy AI-supported dental...',
           description: "",
           section: "News",},{id: "projects-bayesian-detector-combination",
           title: 'Bayesian Detector Combination',
